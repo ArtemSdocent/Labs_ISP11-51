@@ -1,3 +1,4 @@
+using System.Linq;
 using ConferenceRoom.Models;
 
 namespace ConferenceRoom.Services;
